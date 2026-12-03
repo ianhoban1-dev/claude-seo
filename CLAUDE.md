@@ -309,3 +309,10 @@ After cutting a new release (git tag + `gh release create`), run:
 ```
 
 This generates a blog post on https://claude-seo.md/blog/, handles cover image generation, SEO metadata, FAQ schema, internal linking, sitemap/llms.txt updates, Vercel deployment, and Google indexing.
+
+## My sites (per-website SEO projects)
+
+Website SEO work is kept per site in `sites/<domain>/`. Before doing SEO work for a
+site, read `sites/CLAUDE.md` and that site's `SITE.md`, and save outputs into the
+site's folder as described there. New sites are added with
+`bash sites/new-site.sh <domain>`.
