@@ -200,3 +200,6 @@ id_ed25519.*
 # Local scratch and generated decks (never shipped)
 tmp/
 outputs/
+
+# Site data lives in the private repo claude-seo-sites
+/sites/
